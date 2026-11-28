@@ -1,0 +1,10 @@
+@baseURL = https://localhost:5212
+POST {{baseUrl}}/api/employees
+Content-Type: application/json
+{
+"firstName": "Jan",
+"lastName": "Nowak",
+"jobPosition": 1,
+"rate": 6400,
+"bonus": 500
+}
